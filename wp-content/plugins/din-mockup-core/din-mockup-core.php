@@ -420,7 +420,10 @@ add_shortcode('dm_collection', static function ($attributes): string {
         if ($image === '') {
             return '';
         }
-        return '<style>.dm-page .dm-collection-hero{background-image:linear-gradient(90deg,#13171fcc,#13171f87),url("' . esc_url($image) . '")}</style>';
+        return '<style>.dm-page .dm-collection-hero{background-image:linear-gradient(90deg,#13171fcc,#13171f87),url("' . esc_url($image) . '")}'
+            // Small screens: let the banner fill the whole hero and use light text, so the title stays readable.
+            . '@media (max-width:767px){.dm-page .dm-collection-hero.e-con{background-size:cover;background-position:center;padding-top:120px;padding-bottom:28px}'
+            . '.dm-page .dm-collection-hero,.dm-page .dm-collection-hero h1,.dm-page .dm-collection-hero .dm-crumb,.dm-page .dm-collection-hero .dm-crumb a,.dm-page .dm-collection-hero .elementor-widget-text-editor{color:#fff}}</style>';
     }
     if ($part === 'breadcrumb') {
         $directory = esc_url(din_mockup_page_url('collections'));
