@@ -513,27 +513,27 @@ function din_mockup_detail_recommendations(WP_Post $post): string
                 $seen[$item->ID] = true;
                 $found[] = $item;
             }
-            if (count($found) >= 6) {
+            if (count($found) >= 3) {
                 return;
             }
         }
     };
-    $base = ['post_type' => 'dm_mockup', 'post_status' => 'publish', 'posts_per_page' => 6, 'post__not_in' => [$post->ID], 'orderby' => 'date', 'order' => 'DESC'];
+    $base = ['post_type' => 'dm_mockup', 'post_status' => 'publish', 'posts_per_page' => 3, 'post__not_in' => [$post->ID], 'orderby' => 'date', 'order' => 'DESC'];
     $categories = wp_get_object_terms($post->ID, 'dm_mockup_category', ['fields' => 'ids']);
     if (!is_wp_error($categories) && $categories) {
         $collect(array_merge($base, ['tax_query' => [['taxonomy' => 'dm_mockup_category', 'terms' => $categories]]]));
     }
-    if (count($found) < 6) {
+    if (count($found) < 3) {
         $collections = wp_get_object_terms($post->ID, 'dm_collection', ['fields' => 'ids']);
         if (!is_wp_error($collections) && $collections) {
             $collect(array_merge($base, ['tax_query' => [['taxonomy' => 'dm_collection', 'terms' => $collections]]]));
         }
     }
     $cards = '';
-    foreach (array_slice($found, 0, 6) as $item) {
+    foreach (array_slice($found, 0, 3) as $item) {
         $cards .= din_mockup_asset_card($item);
     }
-    return $cards !== '' ? '<div class="dm-grid dm-dynamic-grid dm-detail-recommendations">' . $cards . '</div>' : '';
+    return $cards !== '' ? '<h2 class="dm-detail-more-title">More similar mockups</h2><div class="dm-grid dm-dynamic-grid dm-detail-recommendations">' . $cards . '</div>' : '';
 }
 
 add_shortcode('dm_detail', static function ($attributes): string {
@@ -628,45 +628,50 @@ add_shortcode('dm_detail', static function ($attributes): string {
         return '<div class="dm-detail-gallery">' . $html . '</div>';
     }
     if ($part === 'title_specs') {
-        $items = ['PSD'];
-        $psd_count = trim((string) get_post_meta($post->ID, '_dm_psd_count', true));
-        if ($psd_count !== '') {
-            $items[] = 'PSD files: ' . $psd_count;
-        }
-        $bytes = (int) get_post_meta($post->ID, '_dm_package_bytes', true);
-        $zip_size = $bytes > 0 ? size_format($bytes, 1) : trim((string) get_post_meta($post->ID, '_dm_zip_size', true));
-        if ($zip_size !== '') {
-            $items[] = 'ZIP size: ' . $zip_size;
-        }
-        $dimensions = trim((string) get_post_meta($post->ID, '_dm_dimensions', true));
-        if ($dimensions !== '') {
-            $items[] = 'Canvas: ' . $dimensions;
-        }
-        $categories = wp_get_object_terms($post->ID, 'dm_mockup_category', ['fields' => 'names']);
-        if (!is_wp_error($categories) && $categories) {
-            $items[] = implode(', ', $categories);
-        }
-        return '<h1 class="elementor-heading-title">' . esc_html(get_the_title($post)) . '</h1><p class="dm-detail-specs">' . esc_html(implode(' · ', $items)) . '</p>';
+        return '<h1 class="elementor-heading-title">' . esc_html(get_the_title($post)) . '</h1>'
+            . '<p class="dm-detail-meta">' . esc_html(din_mockup_meta_line($post)) . '</p>';
     }
     if ($part === 'license_download') {
         $legacy = trim((string) get_post_meta($post->ID, '_dm_download_url', true));
         $full = trim((string) get_post_meta($post->ID, '_dm_full_version_url', true));
         $help = esc_url(din_mockup_page_url('help') . '#troubleshooting');
-        $html = '<p class="dm-detail-license">Din Mockup Free License · <a href="' . esc_url(din_mockup_page_url('license')) . '">View license</a></p>';
+        $icon = static fn(string $file): string => '<span class="dm-icon" aria-hidden="true" style="--icon:url(' . esc_url(plugins_url('icons/' . $file, __FILE__)) . ')"></span>';
+        $label = '<span class="dm-download-label">Download PSD</span>' . $icon('lucide-download.svg');
+
+        // File information (Figma: "File information").
+        $psd_count = (int) get_post_meta($post->ID, '_dm_psd_count', true);
+        $dimensions = trim((string) get_post_meta($post->ID, '_dm_dimensions', true));
+        $files = $psd_count > 0 ? ' · ' . ($psd_count === 1 ? '1 PSD file' : $psd_count . ' PSD files') : '';
+        $html = '<section class="dm-detail-section dm-detail-fileinfo" aria-labelledby="dm-file-info"><h2 id="dm-file-info">File information</h2>'
+            . '<p>PSD' . esc_html($files) . '</p>'
+            . ($dimensions !== '' ? '<p>' . esc_html($dimensions) . '</p>' : '') . '</section>';
+
+        // Usage license (Figma: "Usage license").
+        $html .= '<section class="dm-detail-section dm-detail-license" aria-labelledby="dm-usage-license"><h2 id="dm-usage-license">Usage license</h2>'
+            . '<p>Review the asset terms before using the file in a project.</p>'
+            . '<a class="dm-license-link" href="' . esc_url(din_mockup_page_url('license')) . '">View license <span aria-hidden="true">→</span></a></section>';
+
+        // Actions: primary download plus optional secondary "Full Version".
+        $html .= '<div class="dm-detail-actions">';
         if (din_mockup_package_path($post->ID) !== '') {
-            $html .= '<a class="dm-download" href="' . esc_url(din_mockup_package_download_url($post->ID)) . '" data-dm-download>Download PSD</a>';
-            $html .= '<p class="dm-download-error" hidden>We couldn’t start the download. Please try again. <a href="' . $help . '">Get help</a></p>';
+            $html .= '<a class="dm-download" href="' . esc_url(din_mockup_package_download_url($post->ID)) . '" data-dm-download>' . $label . '</a>';
         } elseif ($legacy !== '') {
-            $html .= '<a class="dm-download" href="' . esc_url($legacy) . '">Download PSD</a>';
+            $html .= '<a class="dm-download" href="' . esc_url($legacy) . '">' . $label . '</a>';
         } else {
-            $html .= '<button type="button" class="dm-download" disabled>Download PSD</button>';
-            $html .= '<p class="dm-download-unavailable">This file is currently unavailable. <a href="' . $help . '">Get help</a></p>';
+            $html .= '<button type="button" class="dm-download" disabled>' . $label . '</button>';
         }
         if ($full !== '') {
             $external = parse_url($full, PHP_URL_HOST) && parse_url($full, PHP_URL_HOST) !== parse_url(home_url(), PHP_URL_HOST);
-            $html .= ' <a class="dm-full-version" href="' . esc_url($full) . '"' . ($external ? ' target="_blank" rel="noopener"' : '') . '>Full Version' . ($external ? '<span class="dm-sr-only"> (opens in a new tab)</span>' : '') . '</a>';
+            $html .= '<a class="dm-full-version" href="' . esc_url($full) . '"' . ($external ? ' target="_blank" rel="noopener"' : '') . '>Full Version' . $icon('lucide-external-link.svg') . ($external ? '<span class="dm-sr-only"> (opens in a new tab)</span>' : '') . '</a>';
         }
-        $html .= '<script>(function(){var a=document.querySelector("[data-dm-download]");if(!a||a.dataset.dmBound)return;a.dataset.dmBound="1";var box=a.closest(".dm-detail-download"),err=box?box.querySelector(".dm-download-error"):null;function restore(){a.removeAttribute("aria-disabled");a.classList.remove("is-disabled");a.textContent="Download PSD";}a.addEventListener("click",function(e){e.preventDefault();if(a.hasAttribute("aria-disabled"))return;if(err)err.hidden=true;a.setAttribute("aria-disabled","true");a.classList.add("is-disabled");a.textContent="Preparing download…";var url=a.getAttribute("href");fetch(url,{method:"HEAD",credentials:"same-origin"}).then(function(r){if(!r.ok)throw new Error(r.status);window.location.href=url;setTimeout(restore,1500);}).catch(function(){restore();if(err)err.hidden=false;});});window.addEventListener("pageshow",restore);})();</script>';
+        $html .= '</div>';
+        $html .= '<p class="dm-download-note">For Photoshop. The browser handles the download.</p>';
+        if (din_mockup_package_path($post->ID) !== '') {
+            $html .= '<p class="dm-download-error" hidden>We couldn’t start the download. Please try again. <a href="' . $help . '">Get help</a></p>';
+        } elseif ($legacy === '') {
+            $html .= '<p class="dm-download-unavailable">This file is currently unavailable. <a href="' . $help . '">Get help</a></p>';
+        }
+        $html .= '<script>(function(){var a=document.querySelector("[data-dm-download]");if(!a||a.dataset.dmBound)return;a.dataset.dmBound="1";var box=a.closest(".dm-detail-download"),err=box?box.querySelector(".dm-download-error"):null,lab=a.querySelector(".dm-download-label");function restore(){a.removeAttribute("aria-disabled");a.classList.remove("is-disabled");lab.textContent="Download PSD";}a.addEventListener("click",function(e){e.preventDefault();if(a.hasAttribute("aria-disabled"))return;if(err)err.hidden=true;a.setAttribute("aria-disabled","true");a.classList.add("is-disabled");lab.textContent="Preparing download…";var url=a.getAttribute("href");fetch(url,{method:"HEAD",credentials:"same-origin"}).then(function(r){if(!r.ok)throw new Error(r.status);window.location.href=url;setTimeout(restore,1500);}).catch(function(){restore();if(err)err.hidden=false;});});window.addEventListener("pageshow",restore);})();</script>';
         return '<div class="dm-detail-download">' . $html . '</div>';
     }
     if ($part === 'description') {

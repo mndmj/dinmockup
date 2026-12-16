@@ -82,18 +82,22 @@ function din_mockup_home_collections(string $part): string {
     return $items ? '<div class="dm-grid dm-editorial dm-catalog-grid">' . $items . '</div>' : '<p>No collections yet.</p>';
 }
 
-function din_mockup_asset_card(WP_Post $post): string {
-    $id = $post->ID;
+/** "PSD · 4 files · US format" — shared by asset cards and the Detail title. */
+function din_mockup_meta_line(WP_Post $post): string {
     $parts = ['PSD'];
-    $count = (int) get_post_meta($id, '_dm_psd_count', true);
+    $count = (int) get_post_meta($post->ID, '_dm_psd_count', true);
     if ($count > 0) {
         $parts[] = $count === 1 ? '1 file' : $count . ' files';
     }
-    $label = trim((string) get_post_meta($id, '_dm_format_label', true));
+    $label = trim((string) get_post_meta($post->ID, '_dm_format_label', true));
     if ($label !== '') {
         $parts[] = $label;
     }
-    return din_mockup_card(get_the_title($post), din_mockup_detail_url($id), din_mockup_cover($id), implode(' · ', $parts));
+    return implode(' · ', $parts);
+}
+
+function din_mockup_asset_card(WP_Post $post): string {
+    return din_mockup_card(get_the_title($post), din_mockup_detail_url($post->ID), din_mockup_cover($post->ID), din_mockup_meta_line($post));
 }
 
 add_shortcode('dm_catalog', static function ($attributes): string {

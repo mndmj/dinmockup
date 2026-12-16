@@ -27,9 +27,8 @@ $content = \Elementor\Plugin::$instance->frontend->get_builder_content_for_displ
 </head>
 <body <?php body_class(); ?> data-dm-detail-template="<?php echo esc_attr($template_id); ?>"<?php if (!empty($GLOBALS['din_mockup_unavailable'])) : ?> data-dm-unavailable="<?php echo esc_attr($GLOBALS['din_mockup_unavailable']); ?>"<?php endif; ?>>
     <?php wp_body_open(); ?>
-    <?php if (function_exists('hfe_header_enabled') && hfe_header_enabled()) hfe_render_header(); ?>
+    <?php /* Header and footer come from the Detail template itself (dm-header / dm-footer). Rendering HFE's theme header/footer here duplicated them. */ ?>
     <?php echo $content; ?>
-    <?php if (function_exists('hfe_footer_enabled') && hfe_footer_enabled()) hfe_render_footer(); ?>
     <?php wp_footer(); ?>
 </body>
 </html>
