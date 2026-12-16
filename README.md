@@ -47,6 +47,9 @@ Layanan yang berjalan:
 
 Plugin `din-mockup-core` di-mount langsung dari folder `wp-content/plugins/din-mockup-core`. Perubahan file di folder ini langsung terlihat di container, cukup refresh browser.
 
+Username : dinmockup
+Password : 1
+
 > Jangan jalankan `docker compose down -v`. Perintah ini menghapus volume database dan uploads lokal.
 
 ## Pengujian
