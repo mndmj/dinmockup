@@ -1,0 +1,51 @@
+#masthead .dm-header-menu a.hfe-menu-item:focus-visible {
+    color: var(--link, #1d4ed8);
+}
+
+#masthead .dm-header-menu a.hfe-menu-item:hover {
+    color: var(--blue, #2563eb);
+}
+
+#masthead .dm-header-menu nav.hfe-dropdown a.hfe-menu-item:not([aria-current]):is(:hover, :focus-visible) {
+    background-color: #fff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    #masthead .dm-header-menu a.hfe-menu-item {
+        transition: color 160ms ease;
+    }
+}
+
+.e-con:has(> .dm-header-menu nav.hfe-dropdown) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(var(--min-height, 44px), auto) auto;
+    align-items: center;
+    row-gap: 0;
+}
+
+.dm-header-menu:has(nav.hfe-dropdown),
+.dm-header-menu:has(nav.hfe-dropdown) > .elementor-widget-container,
+.dm-header-menu .hfe-layout-horizontal:has(> nav.hfe-dropdown) {
+    display: contents;
+}
+
+.dm-header-menu .hfe-nav-menu__toggle:has(+ nav.hfe-dropdown) {
+    display: grid;
+    grid-area: 1 / 2;
+    place-items: center;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    margin: 0;
+}
+
+.dm-header-menu .hfe-nav-menu__toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.dm-header-menu nav.hfe-dropdown {
+    grid-area: 2 / 1 / auto / -1;
+    min-inline-size: 0;
+    inline-size: 100%;
+}

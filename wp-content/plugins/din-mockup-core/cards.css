@@ -1,0 +1,67 @@
+.dm-page .dm-dynamic-card > a:has(> .dm-card-meta) {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.dm-page .dm-dynamic-card h3:has(+ .dm-card-meta) {
+    padding: 14px 16px 0;
+    font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.dm-page .dm-card-meta {
+    margin-top: auto;
+    padding: 6px 16px 12px;
+    color: var(--muted, #545d6c);
+    font-size: clamp(13px, 1.1vw, 15px);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .dm-page .dm-sidebar nav > div a {
+        transition: color 160ms ease, background-color 160ms ease;
+    }
+}
+
+.dm-page .dm-sidebar nav > div a:is(:hover, :focus-visible) {
+    color: var(--link);
+    background-color: var(--tint);
+}
+
+.dm-page .dm-card h3,
+.dm-page .dm-card h3 a {
+    color: var(--ink, #181c23);
+}
+
+.dm-page :is(.dm-catalog-collection, .dm-card) img {
+    display: block;
+    width: 100%;
+    border-radius: 16px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.dm-page :is(.dm-catalog-collection, .dm-dynamic-card, .dm-four .dm-card):has(a:focus-visible) {
+    background-color: var(--tint);
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .dm-page :is(.dm-catalog-collection, .dm-dynamic-card, .dm-four .dm-card):hover {
+        background-color: var(--tint);
+        border-color: var(--blue);
+        box-shadow: 0 6px 18px rgb(24 28 35 / 12%);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+    .dm-catalog-collection,
+    .dm-dynamic-card,
+    .dm-four .dm-card {
+        transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+    }
+}

@@ -1,0 +1,272 @@
+:is(#masthead, #colophon) .dm-page {
+    --ink: #181c23;
+    --muted: #545d6c;
+    --blue: #2563eb;
+    --link: #1d4ed8;
+    --tint: #eff6ff;
+    --line: #d9dee6;
+    --pad: clamp(20px,4.45vw,64px);
+    color: var(--ink);
+    background: #fff;
+    font-family: 'DM Jakarta','Plus Jakarta Sans',sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+:is(#masthead, #colophon) .dm-page,
+:is(#masthead, #colophon) .dm-page * {
+    box-sizing: border-box;
+}
+
+:is(#masthead, #colophon) .dm-page.e-con,
+:is(#masthead, #colophon) .dm-page .e-con {
+    --gap: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    --container-widget-width: 100%;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+}
+
+:is(#masthead, #colophon) .dm-page .elementor-widget {
+    margin: 0;
+    width: 100%;
+    min-width: 0;
+}
+
+:is(#masthead, #colophon) .dm-page .elementor-widget-heading .elementor-heading-title,
+:is(#masthead, #colophon) .dm-page h3,
+:is(#masthead, #colophon) .dm-page p,
+:is(#masthead, #colophon) .dm-page a {
+    font-family: inherit;
+}
+
+:is(#masthead, #colophon) .dm-page .elementor-heading-title {
+    color: inherit;
+    font-weight: 750;
+    letter-spacing: -.035em;
+    line-height: 1.16;
+}
+
+:is(#masthead, #colophon) .dm-page h3.elementor-heading-title {
+    font-size: clamp(17px,1.65vw,24px);
+}
+
+:is(#masthead, #colophon) .dm-page p {
+    margin: 0 0 .6em;
+}
+
+:is(#masthead, #colophon) .dm-page .elementor-widget-text-editor {
+    font-size: inherit;
+    color: var(--muted);
+    line-height: 1.48;
+}
+
+:is(#masthead, #colophon) .dm-page a {
+    color: var(--link);
+    text-underline-offset: 3px;
+}
+
+:is(#masthead, #colophon) .dm-page :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-wrap.e-con {
+    width: min(calc(100% - 2 * var(--pad)),1312px);
+    margin-inline: auto;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-header.e-con {
+    border-bottom: 1px solid #eef0f3;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-nav.e-con {
+    min-height: 88px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-brand {
+    width: auto;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-brand .elementor-heading-title {
+    font-size: 23px;
+    white-space: nowrap;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-brand a {
+    color: inherit;
+    text-decoration: none;
+}
+
+:is(#masthead, #colophon) .dm-nav ul,
+:is(#masthead, #colophon) .dm-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+:is(#masthead, #colophon) .dm-nav ul {
+    display: flex;
+    gap: clamp(12px,1.45vw,23px);
+    justify-content: flex-end;
+    align-items: center;
+}
+
+:is(#masthead, #colophon) .dm-nav a {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 17px;
+}
+
+:is(#masthead, #colophon) .dm-nav a[aria-current] {
+    color: var(--link);
+    font-weight: 700;
+}
+
+:is(#masthead, #colophon) .dm-mobile-nav {
+    display: none;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-footer.e-con {
+    margin-top: 56px;
+    background: var(--ink);
+    color: white;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-footer-inner.e-con {
+    display: grid;
+    grid-template-columns: 2.4fr repeat(4,1fr);
+    gap: 30px;
+    padding-block: 50px 62px;
+}
+
+:is(#masthead, #colophon) .dm-footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+:is(#masthead, #colophon) .dm-footer a:hover,
+:is(#masthead, #colophon) .dm-nav a:hover {
+    text-decoration: underline;
+}
+
+:is(#masthead, #colophon) .dm-footer .dm-brand .elementor-heading-title {
+    font-size: clamp(26px,3vw,43px);
+    margin-bottom: 10px;
+}
+
+:is(#masthead, #colophon) .dm-footer .elementor-widget-text-editor {
+    color: #e6edf8;
+}
+
+:is(#masthead, #colophon) .dm-footer h3.elementor-heading-title {
+    font-size: 13px;
+    letter-spacing: .025em;
+    color: #e6edf8;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+:is(#masthead, #colophon) .dm-footer ul {
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+:is(#masthead, #colophon) .dm-mobile-nav summary::-webkit-details-marker {
+    display: none;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-stack.e-con {
+    gap: 12px;
+}
+
+@media (max-width: 1000px) {
+    :is(#masthead, #colophon) .dm-page .dm-footer-inner.e-con {
+        grid-template-columns: 1.8fr repeat(2,1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    :is(#masthead, #colophon) .dm-page .dm-nav.e-con {
+        min-height: 64px;
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    :is(#masthead, #colophon) .dm-nav .dm-nav-desktop {
+        display: none;
+    }
+
+    :is(#masthead, #colophon) .dm-nav .dm-mobile-nav {
+        display: block;
+        width: 100%;
+    }
+
+    :is(#masthead, #colophon) .dm-mobile-nav summary {
+        list-style: none;
+        cursor: pointer;
+        text-align: right;
+        padding: 0 4px;
+        line-height: 36px;
+        font-weight: 750;
+    }
+
+    :is(#masthead, #colophon) .dm-nav .dm-mobile-nav-wrap {
+        width: 100%;
+        margin-top: -51px;
+        padding: 7px 0 0;
+    }
+
+    :is(#masthead, #colophon) .dm-nav .dm-mobile-nav-wrap ul {
+        display: grid;
+        gap: 0;
+        padding: 8px 0;
+    }
+
+    :is(#masthead, #colophon) .dm-nav .dm-mobile-nav-wrap ul a {
+        display: block;
+        padding: 8px 0;
+    }
+
+    :is(#masthead, #colophon) .dm-nav .dm-brand {
+        position: relative;
+        z-index: 1;
+        pointer-events: auto;
+        margin: 16px 0;
+    }
+
+    :is(#masthead, #colophon) .dm-page .dm-footer-inner.e-con {
+        grid-template-columns: 1fr;
+        padding-block: 32px;
+        gap: 22px;
+    }
+}
+
+:is(#masthead, #colophon) .dm-page .elementor-widget-text-editor,
+:is(#masthead, #colophon) .dm-page .elementor-widget-text-editor p,
+:is(#masthead, #colophon) .dm-page .elementor-widget-html {
+    font-family: 'DM Jakarta','Plus Jakarta Sans',sans-serif;
+}
+
+:is(#masthead, #colophon) .dm-page .dm-nav>.dm-nav-desktop {
+    width: auto;
+}
+
+:is(#masthead, #colophon) .dm-nav .dm-mobile-nav-wrap {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    :is(#masthead, #colophon) .dm-nav .dm-mobile-nav-wrap {
+        display: block;
+    }
+}

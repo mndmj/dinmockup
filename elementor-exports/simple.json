@@ -1,0 +1,770 @@
+{
+  "title": "Simple mockups",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "elementor_canvas",
+    "hide_title": "yes"
+  },
+  "content": [
+    {
+      "id": "000022d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "_title": "Simple mockups",
+        "css_classes": "dm-page"
+      },
+      "elements": [
+        {
+          "id": "0000215",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<style>\n@font-face{font-family:'DM Jakarta';src:url('/wp-content/uploads/din-mockup-preview/plus-jakarta-sans.ttf') format('truetype');font-weight:200 800;font-display:swap}\n.dm-page{--ink:#181c23;--muted:#545d6c;--blue:#2563eb;--link:#1d4ed8;--tint:#eff6ff;--line:#d9dee6;--pad:clamp(20px,4.45vw,64px);color:var(--ink);background:#fff;font-family:'DM Jakarta','Plus Jakarta Sans',sans-serif;font-size:16px;line-height:1.5}\n.dm-page,.dm-page *{box-sizing:border-box}\n.dm-page.e-con,.dm-page .e-con{--gap:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;--container-widget-width:100%;gap:0;padding:0;margin:0}\n.dm-page .elementor-widget{margin:0;width:100%;min-width:0}\n.dm-page .elementor-widget-heading .elementor-heading-title,.dm-page h1,.dm-page h2,.dm-page h3,.dm-page p,.dm-page button,.dm-page input,.dm-page textarea,.dm-page select,.dm-page a,.dm-page .elementor-button{font-family:inherit}\n.dm-page .elementor-heading-title{color:inherit;font-weight:750;letter-spacing:-.035em;line-height:1.16}\n.dm-page h1.elementor-heading-title{font-size:clamp(36px,4vw,60px);font-weight:800}\n.dm-page h2.elementor-heading-title{font-size:clamp(24px,2.45vw,36px)}\n.dm-page h3.elementor-heading-title{font-size:clamp(17px,1.65vw,24px)}\n.dm-page p{margin:0 0 .6em}\n.dm-page .elementor-widget-text-editor{font-size:inherit;color:var(--muted);line-height:1.48}\n.dm-page a{color:var(--link);text-underline-offset:3px}\n.dm-page :focus-visible{outline:3px solid var(--blue);outline-offset:3px}\n.dm-page .dm-wrap.e-con{width:min(calc(100% - 2 * var(--pad)),1312px);margin-inline:auto}\n.dm-page .dm-header.e-con{border-bottom:1px solid #eef0f3}\n.dm-page .dm-nav.e-con{min-height:88px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:24px}\n.dm-page .dm-brand{width:auto}\n.dm-page .dm-brand .elementor-heading-title{font-size:23px;white-space:nowrap}\n.dm-page .dm-brand a{color:inherit;text-decoration:none}\n.dm-nav ul,.dm-footer ul{list-style:none;padding:0;margin:0}\n.dm-nav ul{display:flex;gap:clamp(12px,1.45vw,23px);justify-content:flex-end;align-items:center}\n.dm-nav a{color:var(--ink);text-decoration:none;font-size:17px}\n.dm-nav a[aria-current]{color:var(--link);font-weight:700}\n.dm-mobile-nav{display:none}\n.dm-page .dm-footer.e-con{margin-top:56px;background:var(--ink);color:white}\n.dm-page .dm-footer-inner.e-con{display:grid;grid-template-columns:2.4fr repeat(4,1fr);gap:30px;padding-block:50px 62px}\n.dm-footer a{color:#fff;text-decoration:none}\n.dm-footer a:hover,.dm-nav a:hover{text-decoration:underline}\n.dm-footer .dm-brand .elementor-heading-title{font-size:clamp(26px,3vw,43px);margin-bottom:10px}\n.dm-footer .elementor-widget-text-editor{color:#e6edf8}\n.dm-footer h3.elementor-heading-title{font-size:13px;letter-spacing:.025em;color:#e6edf8;margin-bottom:12px;text-transform:uppercase}\n.dm-footer ul{font-size:14px;line-height:1.55}\n.dm-page .dm-hero.e-con{align-items:center;text-align:center;padding-block:clamp(56px,7vw,88px) clamp(46px,6vw,68px);gap:20px}\n.dm-page .dm-hero h1.elementor-heading-title{font-size:clamp(40px,5.35vw,76px);line-height:1.14;max-width:1110px;margin-inline:auto;letter-spacing:-.055em}\n.dm-hero .dm-intro{max-width:610px;font-size:20px}\n.dm-search{display:flex;align-items:center;gap:8px;width:min(100%,600px);margin-inline:auto}\n.dm-search input{min-width:0;flex:1;background:white;border:1px solid #8994a4;border-radius:999px;padding:10px 14px 10px 40px;font-size:14px;color:var(--ink);background-image:url('/wp-content/uploads/din-mockup-preview/imgLucideSearch.svg');background-repeat:no-repeat;background-size:17px;background-position:13px center}\n.dm-search button,.dm-controls .dm-apply,.dm-link-button,.dm-page .elementor-button{display:inline-flex;justify-content:center;align-items:center;min-height:40px;padding:10px 20px;border:1px solid transparent;border-radius:999px;background:var(--blue);color:white;text-decoration:none;font-weight:700;font-size:14px;line-height:1.25;white-space:nowrap;cursor:pointer}\n.dm-page .elementor-button:hover,.dm-search button:hover,.dm-controls .dm-apply:hover{background:#1d4ed8;color:white}\n.dm-page .dm-secondary .elementor-button{background:var(--tint);color:var(--link)}\n.dm-page .dm-disabled .elementor-button,.dm-contact button:disabled{background:#e9edf3;color:#545d6c;cursor:default}\n.dm-page .dm-link-widget .elementor-button{background:none;color:var(--link);padding:0;min-height:0}\n.dm-page .dm-section.e-con{gap:22px;margin-bottom:32px}\n.dm-page .dm-section-head.e-con,.dm-page .dm-actions.e-con{display:flex;flex-direction:row;align-items:center;gap:14px}\n.dm-page .dm-section-head.e-con{justify-content:space-between}\n.dm-section-head>.elementor-widget-button{width:auto}\n.dm-page .dm-grid.e-con{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}\n.dm-page .dm-four.e-con{grid-template-columns:repeat(4,minmax(0,1fr))}\n.dm-page .dm-card.e-con,.dm-page .dm-box.e-con{border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden}\n.dm-page .dm-card.e-con{min-width:0}\n.dm-card .elementor-widget-image img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}\n.dm-card .elementor-widget-image a{display:block;width:100%}\n.dm-card h3.elementor-heading-title{padding:14px 16px 16px;font-size:clamp(15px,1.4vw,20px)}\n.dm-card h3 a{color:var(--ink);text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}\n.dm-card:focus-within,.dm-card:hover{border-color:#8994a4}\n.dm-page .dm-box.e-con{padding:24px;gap:10px}\n.dm-page .dm-tint.e-con{background:var(--tint)}\n.dm-page .dm-editorial.e-con{gap:24px}\n.dm-page .dm-editorial .dm-box.e-con{min-height:100%}\n.dm-page .dm-editorial .dm-editorial-first{grid-column:span 2}\n.dm-editorial .elementor-widget-image a{display:block;width:100%}\n.dm-editorial .elementor-widget-image img{display:block;width:100%;height:150px;object-fit:cover;border-radius:16px}\n.dm-editorial .dm-editorial-first .elementor-widget-image img,.dm-editorial .dm-editorial-second .elementor-widget-image img{height:230px}\n.dm-page .dm-categories{font-size:15px}\n.dm-categories a{display:inline-block;margin:0 15px 3px 0;text-decoration:none}\n.dm-page .dm-banner.e-con{color:white;background-size:cover;background-position:center;min-height:380px;justify-content:center}\n.dm-page .dm-banner-inner.e-con{gap:15px;padding-block:50px}\n.dm-page .dm-banner .elementor-widget-text-editor{color:white}\n.dm-crumb{font-size:13px;color:var(--muted);line-height:1.4}\n.dm-crumb a{color:inherit;text-decoration:none}\n.dm-banner .dm-crumb{color:#fff}\n.dm-crumb-mobile{display:none}\n.dm-page .dm-searchbar.e-con{margin-top:-43px;position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;padding:20px 24px;min-height:88px;margin-bottom:36px}\n.dm-searchbar .dm-search{width:100%}\n.dm-page .dm-catalog-body.e-con{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start;gap:24px;margin-bottom:65px}\n.dm-page .dm-catalog-main.e-con{gap:14px}\n.dm-page .dm-sidebar.e-con{position:relative;padding:17px;gap:0}\n.dm-sidebar nav>div{padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--line)}\n.dm-sidebar nav>div:last-child{padding-bottom:0;margin-bottom:0;border:0}\n.dm-sidebar p{font-size:13px;color:var(--muted)}\n.dm-sidebar a,.dm-sidebar summary{display:flex;align-items:center;gap:9px;color:var(--ink);padding:6px 5px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;cursor:pointer}\n.dm-sidebar a[aria-current],.dm-sidebar .dm-collection-on{color:var(--link);background:var(--tint)}\n.dm-sidebar .dm-sidebar-sub{margin-left:23px;padding-left:12px;border-left:1px solid var(--line)}\n.dm-sidebar img,.dm-small-icon{width:16px;height:16px;display:inline-block}\n.dm-sidebar .dm-sidebar-close{display:none}\n.dm-count{color:var(--muted);margin:0;font-size:14px}\n.dm-controls{display:flex;flex-wrap:wrap;gap:10px;position:relative}\n.dm-controls summary,.dm-controls a.dm-pill,.dm-controls select,.dm-controls button.dm-pill{list-style:none;border:1px solid #8994a4;border-radius:999px;padding:9px 14px;min-height:40px;min-width:110px;background:#fff;color:var(--ink);font-size:14px;font-weight:700;cursor:pointer;text-decoration:none}\n.dm-controls summary::-webkit-details-marker,.dm-mobile-nav summary::-webkit-details-marker{display:none}\n.dm-controls .dm-sort{margin-left:auto}\n.dm-controls .dm-open-collections{display:none}\n.dm-filter-pop{position:absolute;top:48px;left:0;z-index:5;width:min(448px,100%);border:1px solid var(--line);border-radius:20px;background:white;padding:22px;box-shadow:0 8px 24px #171c2429}\n.dm-filter-pop h3{margin:0 0 14px;font-size:22px}\n.dm-filter-pop label{display:flex;gap:12px;justify-content:space-between;align-items:center;margin:10px 0;font-weight:700}\n.dm-filter-pop select{max-width:60%}\n.dm-filter-pop .dm-x{position:absolute;right:18px;top:18px;border:0;background:var(--tint);border-radius:50%;width:34px;height:34px;cursor:pointer}\n.dm-filter-pop .dm-apply{display:table;margin:15px 0 0 auto}\n.dm-chips{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:13px}\n.dm-chips a{padding:4px 11px;background:var(--tint);border-radius:999px;text-decoration:none;font-weight:700}\n.dm-chips .dm-clear{background:none;text-decoration:underline}\n.dm-page .dm-promo.e-con{min-height:210px;align-items:flex-start;justify-content:center;gap:10px;padding:26px 44px;overflow:hidden;border:1px solid #d7e7fc;border-radius:20px;background:linear-gradient(100deg,#f5faff 0%,#e7f1ff 48%,#bed9ff 100%);position:relative}\n.dm-promo .dm-promo-art{position:absolute;right:0;top:0;width:43%;height:100%;overflow:hidden;pointer-events:none}\n.dm-promo-art img{position:absolute;max-width:none}\n.dm-promo-art .glow{width:110%;left:0;top:-10%}\n.dm-promo-art .card-a{width:45%;left:7%;top:34%}\n.dm-promo-art .card-b{width:52%;left:31%;top:7%}\n.dm-promo-art .card-c{width:44%;left:59%;top:-18%}\n.dm-promo h2 span{color:var(--link)}\n.dm-page .dm-info-hero.e-con{margin-top:32px;padding:30px 32px;grid-template-columns:1fr 1fr;display:grid;gap:30px;align-items:center;background:var(--tint);border-radius:20px;margin-bottom:48px}\n.dm-page .dm-info-hero h1.elementor-heading-title{font-size:clamp(34px,3.4vw,49px)}\n.dm-page .dm-flow.e-con{gap:28px}\n.dm-page .dm-split.e-con{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:start}\n.dm-page .dm-split-balanced.e-con{grid-template-columns:1fr 1fr;align-items:center}\n.dm-page .dm-rounded img{width:100%;border-radius:20px;display:block}\n.dm-page .dm-stack.e-con{gap:12px}\n.dm-page .dm-space-top.e-con{margin-top:38px}\n.dm-page .dm-detail.e-con{margin-top:36px;gap:24px}\n.dm-page .dm-detail-grid.e-con{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);grid-template-areas:'gallery head' 'gallery specs' 'gallery license' 'gallery rest';column-gap:42px;row-gap:18px;align-items:start}\n.dm-detail-grid .dm-detail-gallery{grid-area:gallery}\n.dm-detail-grid .dm-detail-head{grid-area:head}\n.dm-detail-grid .dm-detail-specs{grid-area:specs}\n.dm-detail-grid .dm-detail-license{grid-area:license}\n.dm-detail-grid .dm-detail-rest{grid-area:rest}\n.dm-detail-gallery img{width:100%;max-height:620px;object-fit:contain;border-radius:12px;display:block}\n.dm-page .dm-detail-head h1.elementor-heading-title{font-size:clamp(32px,3.45vw,52px)}\n.dm-page .dm-detail-specs h2.elementor-heading-title,.dm-page .dm-detail-license h2.elementor-heading-title{font-size:21px}\n.dm-page .dm-detail-desc.e-con{max-width:850px;margin-top:22px}\n.dm-faq details{border:1px solid var(--line);border-radius:13px;margin-bottom:12px;background:white}\n.dm-faq details[open]{background:var(--tint)}\n.dm-faq summary{padding:16px 19px;display:flex;gap:12px;justify-content:space-between;cursor:pointer;font-weight:750;list-style:none}\n.dm-faq summary img{width:16px;flex-shrink:0}\n.dm-faq details .minus,.dm-faq details[open] .plus{display:none}\n.dm-faq details[open] .minus{display:block}\n.dm-faq details p{padding:0 20px 17px;margin:0;color:var(--muted)}\n.dm-contact label{display:grid;gap:5px;margin:0 0 14px;font-weight:700;font-size:14px}\n.dm-contact input,.dm-contact textarea{display:block;width:100%;border:1px solid #8994a4;border-radius:12px;padding:9px 12px;background:#fff;color:var(--ink);font-size:15px}\n.dm-contact textarea{min-height:100px;resize:vertical}\n.dm-contact .dm-form-note{color:var(--muted);margin:12px 0 0;font-size:14px}\n.dm-status{padding:22px;border:1px solid var(--line);border-radius:16px;color:var(--muted)}\n@media(max-width:1000px){\n.dm-page .dm-catalog-body.e-con{grid-template-columns:minmax(0,1fr)}\n.dm-page .dm-catalog-body>.dm-sidebar{display:none}\n.dm-page .dm-catalog-body>.dm-sidebar:target{display:flex;position:fixed;z-index:80;left:0;top:0;bottom:0;width:min(310px,88vw);background:white;box-shadow:0 0 0 200vmax #181c2370;overflow:auto}\n.dm-sidebar .dm-sidebar-close,.dm-controls .dm-open-collections{display:inline-flex}\n.dm-page .dm-footer-inner.e-con{grid-template-columns:1.8fr repeat(2,1fr)}\n}\n@media(max-width:760px){\n.dm-page .dm-nav.e-con{min-height:64px;flex-wrap:wrap;gap:0}\n.dm-nav .dm-nav-desktop{display:none}.dm-nav .dm-mobile-nav{display:block;width:100%}\n.dm-mobile-nav summary{list-style:none;cursor:pointer;text-align:right;padding:0 4px;line-height:36px;font-weight:750}\n.dm-nav .dm-mobile-nav-wrap{width:100%;margin-top:-51px;padding:7px 0 0}\n.dm-nav .dm-mobile-nav-wrap ul{display:grid;gap:0;padding:8px 0}\n.dm-nav .dm-mobile-nav-wrap ul a{display:block;padding:8px 0}\n.dm-nav .dm-brand{position:relative;z-index:1;pointer-events:auto;margin:16px 0}\n.dm-page .dm-hero.e-con{align-items:flex-start;text-align:left;gap:10px;padding-block:38px}\n.dm-page .dm-hero h1.elementor-heading-title{font-size:clamp(32px,7vw,44px)}\n.dm-hero .dm-intro{font-size:16px}\n.dm-page .dm-section-head.e-con,.dm-page .dm-split.e-con,.dm-page .dm-info-hero.e-con{grid-template-columns:1fr;flex-direction:column;align-items:flex-start;gap:10px}\n.dm-page .dm-grid.e-con{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}\n.dm-page .dm-editorial .dm-editorial-first{grid-column:1/-1}\n.dm-editorial .elementor-widget-image img,.dm-editorial .dm-editorial-second .elementor-widget-image img{height:110px}\n.dm-editorial .dm-editorial-first .elementor-widget-image img{height:150px}\n.dm-page .dm-editorial .dm-box.e-con{padding:13px}\n.dm-page .dm-banner.e-con{min-height:290px}\n.dm-page .dm-banner.dm-collection-hero.e-con{padding-top:175px;background-size:auto 175px;background-repeat:no-repeat;background-color:#fff;color:var(--ink);min-height:auto}\n.dm-page .dm-banner.dm-collection-hero .elementor-widget-text-editor,.dm-page .dm-banner.dm-collection-hero .dm-crumb{color:var(--muted)}\n.dm-page .dm-banner-inner.e-con{padding-block:20px;gap:8px}\n.dm-page .dm-searchbar.e-con{grid-template-columns:1fr;gap:10px;margin-top:0;margin-bottom:22px;padding:0;border:0}\n.dm-page .dm-searchbar h2.elementor-heading-title{font-size:20px}\n.dm-crumb-desktop{display:none}.dm-crumb-mobile{display:inline}\n.dm-controls .dm-shortcut{display:none}\n.dm-controls .dm-sort{margin-left:0}\n.dm-filter-pop{position:fixed;top:auto;bottom:0;left:0;width:100%;border-radius:20px 20px 0 0;z-index:90;box-shadow:0 0 0 200vmax #181c2370}\n.dm-page .dm-promo.e-con{padding:22px;min-height:150px}.dm-promo-art{display:none}\n.dm-page .dm-detail-grid.e-con{grid-template-columns:1fr;grid-template-areas:'head' 'gallery' 'specs' 'license' 'rest';gap:20px}\n.dm-page .dm-footer-inner.e-con{grid-template-columns:1fr;padding-block:32px;gap:22px}\n.dm-page .dm-info-hero.e-con{margin-bottom:25px;padding:22px}\n}\n@media(max-width:354px){.dm-page .dm-grid.e-con{grid-template-columns:1fr}.dm-page .dm-editorial .dm-editorial-first{grid-column:auto}}\n\r\n.dm-page .elementor-widget-text-editor,.dm-page .elementor-widget-text-editor p,.dm-page .elementor-widget-html{font-family:'DM Jakarta','Plus Jakarta Sans',sans-serif}.dm-page .dm-hero .dm-intro{max-width:610px;margin-inline:auto;font-size:20px}.dm-page .dm-detail-gallery img{max-height:none;max-width:100%;height:auto;border-radius:12px}.dm-page .dm-detail-gallery .elementor-widget-image .elementor-widget-container{border-radius:12px;overflow:hidden}.dm-page .dm-info-hero .elementor-widget-text-editor{min-width:0}@media(max-width:760px){.dm-page .dm-hero .dm-intro{font-size:16px}.dm-page .dm-detail-head .dm-detail-summary{display:none}}.dm-page .dm-nav>.dm-nav-desktop{width:auto}.dm-nav .dm-mobile-nav-wrap{display:none}.dm-promo .dm-promo-art .dm-promo-art{width:100%;height:100%}.dm-faq-grid.e-con{grid-template-columns:1fr 3fr}@media(max-width:760px){.dm-nav .dm-mobile-nav-wrap{display:block}.dm-page .dm-faq-grid.e-con{grid-template-columns:1fr}}.dm-page .dm-search .dm-search-clear{display:none}.dm-search:has(input[name=mockup]:not(:placeholder-shown)) .dm-search-clear{display:inline-grid;min-height:24px;padding:0;width:26px;margin-left:-36px;margin-right:9px;background:transparent;color:var(--muted);z-index:1}.dm-search .dm-search-icon{display:none}.dm-detail-grid>.dm-detail-meta.e-con{display:contents}.dm-page .dm-detail-meta>.dm-detail-specs.e-con{gap:8px}.dm-page .dm-card .elementor-widget-image img{height:auto}.dm-page .dm-text-inline p{margin:0}.dm-page .dm-spaced.e-con{margin-top:36px;margin-bottom:36px}.dm-plain-nav a{color:var(--ink)}.dm-page .dm-button-compact{width:auto}.dm-filter .dm-filter-options{border:0;padding:0;margin:0}.dm-page .dm-sample-dim{color:var(--muted);font-size:14px}\n@media(max-width:760px){.dm-search .dm-search-text{display:none}.dm-search .dm-search-icon{display:block;filter:brightness(0) invert(1)}.dm-search button[type=submit]{padding:8px 12px}.dm-page .dm-detail-meta>.dm-detail-head.e-con{grid-row:1}.dm-page .dm-detail-meta>.dm-detail-specs.e-con{grid-row:3}}</style><script>(()=>{if(window.dmPreviewUI)return;window.dmPreviewUI=true;document.addEventListener('submit',e=>{const f=e.target;if(f.matches('.dm-search')){e.preventDefault();const hasText=f.elements.mockup.value.trim();location.href=hasText?f.dataset.results:f.dataset.empty;}if(f.matches('.dm-contact')){e.preventDefault();f.querySelector('[role=status]').textContent='Preview only. No message was sent.';}});document.addEventListener('click',e=>{const close=e.target.closest('.dm-x');if(close){const d=close.closest('details');d.open=false;d.querySelector('summary').focus();}const shortcut=e.target.closest('[data-dm-filter]');if(shortcut){const d=shortcut.closest('.dm-controls').querySelector('details');d.open=true;d.querySelector('[name='+shortcut.dataset.dmFilter+']').focus();}const c=e.target.closest('[data-dm-clear]');if(c){const i=c.closest('form').elements.mockup;i.value='';i.focus();}});document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const d=e.target.closest('.dm-filter[open],.dm-mobile-nav[open]');if(d){d.open=false;d.querySelector('summary').focus();}if(location.hash==='#collections-panel'){location.hash='results';document.querySelector('.dm-open-collections')?.focus();}});})();</script>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "000021a",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "_title": "Header",
+            "css_classes": "dm-header",
+            "html_tag": "header"
+          },
+          "elements": [
+            {
+              "id": "0000219",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Navigation",
+                "css_classes": "dm-wrap dm-nav"
+              },
+              "elements": [
+                {
+                  "id": "0000216",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Din Mockup",
+                    "header_size": "p",
+                    "_css_classes": "dm-brand",
+                    "link": {
+                      "url": "/?pagename=home"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000217",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<nav class=\"dm-nav-desktop\" aria-label=\"Primary\"><ul><li><a href=\"/?pagename=mockups\" aria-current=\"page\">Mockups</a></li><li><a href=\"/?pagename=about\">About</a></li><li><a href=\"/?pagename=help\">Help</a></li><li><a href=\"/?pagename=faq\">FAQ</a></li><li><a href=\"/?pagename=license\">License</a></li><li><a href=\"/?pagename=contact\">Contact</a></li></ul></nav>",
+                    "_css_classes": "dm-nav-desktop"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000218",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<details class=\"dm-mobile-nav\"><summary>Menu</summary><nav aria-label=\"Primary\"><ul><li><a href=\"/?pagename=mockups\" aria-current=\"page\">Mockups</a></li><li><a href=\"/?pagename=about\">About</a></li><li><a href=\"/?pagename=help\">Help</a></li><li><a href=\"/?pagename=faq\">FAQ</a></li><li><a href=\"/?pagename=license\">License</a></li><li><a href=\"/?pagename=contact\">Contact</a></li></ul></nav></details>",
+                    "_css_classes": "dm-mobile-nav-wrap"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "000021b",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "_title": "Main content",
+            "css_classes": "dm-content",
+            "html_tag": "main"
+          },
+          "elements": [
+            {
+              "id": "00001f5",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Simple mockups",
+                "css_classes": "dm-banner dm-collection-hero"
+              },
+              "elements": [
+                {
+                  "id": "00001f0",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<style>.dm-page .dm-banner.dm-collection-hero{background-image:linear-gradient(90deg,rgba(19,23,31,.80),rgba(19,23,31,.53)),url(\"/wp-content/uploads/din-mockup-preview/imgImagePlaceholder3.png\")}</style>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "00001f4",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Banner content",
+                    "css_classes": "dm-wrap dm-banner-inner"
+                  },
+                  "elements": [
+                    {
+                      "id": "00001f1",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<nav class=\"dm-crumb\" aria-label=\"Breadcrumb\"><span class=\"dm-crumb-desktop\"><a href=\"/?pagename=home\">Home</a> <span aria-hidden=\"true\">/</span> <a href=\"/?pagename=collections\">All Collections</a> <span aria-hidden=\"true\">/</span> <span aria-current=\"page\">Simple mockups</span></span><span class=\"dm-crumb-mobile\"><a href=\"/?pagename=collections\">‹ All Collections</a></span></nav>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00001f2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Simple mockups",
+                        "header_size": "h1",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00001f3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Photo-based compositions with depth and texture.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "00001f8",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Search panel",
+                "css_classes": "dm-wrap dm-searchbar dm-box"
+              },
+              "elements": [
+                {
+                  "id": "00001f6",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Browse the collection",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "00001f7",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<form class=\"dm-search\" action=\"/\" role=\"search\" data-results=\"/?pagename=search-studio#results\" data-empty=\"/?pagename=simple\"><input type=\"hidden\" name=\"pagename\" value=\"search-studio\"><input name=\"mockup\" type=\"search\" aria-label=\"Search in Simple\" placeholder=\"Search in Simple\" value=\"\"><button class=\"dm-search-clear\" type=\"button\" aria-label=\"Clear search\" data-dm-clear>×</button><button type=\"submit\" aria-label=\"Search\"><span class=\"dm-search-text\">Search&nbsp; →</span><img class=\"dm-small-icon dm-search-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgLucideSearch.svg\"></button></form>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000203",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Catalog results",
+                "css_classes": "dm-wrap dm-catalog-body"
+              },
+              "elements": [
+                {
+                  "id": "00001fa",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Collections sidebar",
+                    "css_classes": "dm-sidebar dm-box",
+                    "_element_id": "collections-panel"
+                  },
+                  "elements": [
+                    {
+                      "id": "00001f9",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<nav aria-label=\"Collections\"><a class=\"dm-sidebar-close\" href=\"#results\">Close collections</a><div><p>Browse</p><a href=\"/?pagename=featured\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgLucideHeart.svg\">Featured</a><a href=\"/?pagename=mockups\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgLucideClock.svg\">Latest uploads</a></div><div><p>Collections</p><a href=\"/?pagename=studio\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonStudio.svg\">Studio</a><div class=\"dm-sidebar-sub\"><a href=\"/?pagename=search-results\">Business Cards</a><a href=\"/?pagename=minimal-stationery\">Stationery</a></div><a href=\"/?pagename=packaging\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonPackaging.svg\">Packaging</a><a href=\"/?pagename=urban\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonUrban.svg\">Urban</a><a href=\"/?pagename=simple\" aria-current=\"page\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonSimple.svg\">Simple</a><a href=\"/?pagename=scene-creator-kit\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonSceneCreatorKit.svg\">Scene Creator Kit</a></div><div><p>Resources</p><a href=\"/?pagename=license\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonLicense.svg\">License</a><a href=\"/?pagename=help\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonHelp.svg\">Help</a><a href=\"/?pagename=contact\" class=\"\"><img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgIkonContact.svg\">Contact</a></div></nav>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000202",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Results",
+                    "css_classes": "dm-catalog-main",
+                    "_element_id": "results"
+                  },
+                  "elements": [
+                    {
+                      "id": "00001fb",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Simple collection",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00001fc",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>1 mockups</p>",
+                        "_css_classes": "dm-count"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00001fd",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"dm-controls\"><a class=\"dm-pill dm-open-collections\" href=\"#collections-panel\">Collections</a><details class=\"dm-filter\"><summary>Filters&nbsp; <img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgLucideChevronDown.svg\"></summary><div class=\"dm-filter-pop\"><h3>Filters</h3><button class=\"dm-x\" type=\"button\" aria-label=\"Close filters\">×</button><fieldset class=\"dm-filter-options\"><label>Category<select name=\"category\"><option selected>Any</option><option>Business Cards</option><option>Stationery</option></select></label><label>Orientation<select name=\"orientation\"><option selected>Any</option><option>Landscape</option><option>Portrait</option><option>Square</option></select></label></fieldset><a class=\"dm-apply\" href=\"/?pagename=search-results#results\">Apply</a></div></details><button class=\"dm-pill dm-shortcut\" type=\"button\" data-dm-filter=\"category\">Category&nbsp; <img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgLucideChevronDown.svg\"></button><button class=\"dm-pill dm-shortcut\" type=\"button\" data-dm-filter=\"orientation\">Orientation&nbsp; <img class=\"dm-small-icon\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgLucideChevronDown.svg\"></button></div>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000201",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "_title": "Mockup cards",
+                        "css_classes": "dm-grid "
+                      },
+                      "elements": [
+                        {
+                          "id": "0000200",
+                          "elType": "container",
+                          "isInner": false,
+                          "settings": {
+                            "content_width": "full",
+                            "_title": "Paper branding mockup",
+                            "css_classes": "dm-card"
+                          },
+                          "elements": [
+                            {
+                              "id": "00001fe",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "settings": {
+                                "image": {
+                                  "url": "/wp-content/uploads/din-mockup-preview/imgPhotoBrandingPaper.png",
+                                  "id": "",
+                                  "size": "",
+                                  "alt": "Paper branding mockup"
+                                },
+                                "image_size": "full",
+                                "caption_source": "none",
+                                "_css_classes": "",
+                                "link_to": "custom",
+                                "link": {
+                                  "url": "/?pagename=paper-branding",
+                                  "custom_attributes": "aria-label|Paper branding mockup"
+                                }
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "00001ff",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Paper branding mockup",
+                                "header_size": "h3",
+                                "_css_classes": "",
+                                "link": {
+                                  "url": "/?pagename=paper-branding"
+                                }
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "000020f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Recommended mockups",
+                "css_classes": "dm-wrap dm-section"
+              },
+              "elements": [
+                {
+                  "id": "0000204",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Recommended mockups",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000020e",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Recommended mockups",
+                    "css_classes": "dm-grid "
+                  },
+                  "elements": [
+                    {
+                      "id": "0000207",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "_title": "Cropped women’s t-shirt mockup",
+                        "css_classes": "dm-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "0000205",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "/wp-content/uploads/din-mockup-preview/imgPhotoCroppedTee.png",
+                              "id": "",
+                              "size": "",
+                              "alt": "Cropped women’s t-shirt mockup"
+                            },
+                            "image_size": "full",
+                            "caption_source": "none",
+                            "_css_classes": "",
+                            "link_to": "custom",
+                            "link": {
+                              "url": "/?pagename=cropped-womens-tee",
+                              "custom_attributes": "aria-label|Cropped women’s t-shirt mockup"
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "0000206",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Cropped women’s t-shirt mockup",
+                            "header_size": "h3",
+                            "_css_classes": "",
+                            "link": {
+                              "url": "/?pagename=cropped-womens-tee"
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "000020a",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "_title": "Steel bus bench advertising mockup",
+                        "css_classes": "dm-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "0000208",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "/wp-content/uploads/din-mockup-preview/imgPhotoSteelBusBench.png",
+                              "id": "",
+                              "size": "",
+                              "alt": "Steel bus bench advertising mockup"
+                            },
+                            "image_size": "full",
+                            "caption_source": "none",
+                            "_css_classes": "",
+                            "link_to": "custom",
+                            "link": {
+                              "url": "/?pagename=steel-bus-bench",
+                              "custom_attributes": "aria-label|Steel bus bench advertising mockup"
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "0000209",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Steel bus bench advertising mockup",
+                            "header_size": "h3",
+                            "_css_classes": "",
+                            "link": {
+                              "url": "/?pagename=steel-bus-bench"
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "000020d",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "_title": "Saddle-stitched brochure mockup",
+                        "css_classes": "dm-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "000020b",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "settings": {
+                            "image": {
+                              "url": "/wp-content/uploads/din-mockup-preview/imgPhotoSaddleStitchedBrochure.png",
+                              "id": "",
+                              "size": "",
+                              "alt": "Saddle-stitched brochure mockup"
+                            },
+                            "image_size": "full",
+                            "caption_source": "none",
+                            "_css_classes": "",
+                            "link_to": "custom",
+                            "link": {
+                              "url": "/?pagename=saddle-stitched-brochure",
+                              "custom_attributes": "aria-label|Saddle-stitched brochure mockup"
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "000020c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Saddle-stitched brochure mockup",
+                            "header_size": "h3",
+                            "_css_classes": "",
+                            "link": {
+                              "url": "/?pagename=saddle-stitched-brochure"
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0000214",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Explore more collections",
+                "css_classes": "dm-wrap dm-promo"
+              },
+              "elements": [
+                {
+                  "id": "0000210",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<div class=\"dm-promo-art\" aria-hidden=\"true\"><img class=\"glow\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgCahayaBiru.svg\"><img class=\"card-c\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgFace1.svg\"><img class=\"card-a\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgFace2.svg\"><img class=\"card-b\" alt=\"\" aria-hidden=\"true\" src=\"/wp-content/uploads/din-mockup-preview/imgFace.svg\"></div>",
+                    "_css_classes": "dm-promo-art"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000211",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Explore more<br><span>collections</span>",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000212",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Find more mockups for packaging, urban scenes, and print.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000213",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Browse all mockups →",
+                    "_css_classes": "",
+                    "link": {
+                      "url": "/?pagename=mockups"
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "000022c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "_title": "Footer",
+            "css_classes": "dm-footer",
+            "html_tag": "footer"
+          },
+          "elements": [
+            {
+              "id": "000022b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "_title": "Footer navigation",
+                "css_classes": "dm-wrap dm-footer-inner"
+              },
+              "elements": [
+                {
+                  "id": "000021e",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Brand",
+                    "css_classes": "dm-stack "
+                  },
+                  "elements": [
+                    {
+                      "id": "000021c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Din Mockup",
+                        "header_size": "h2",
+                        "_css_classes": "dm-brand",
+                        "link": {
+                          "url": "/?pagename=home"
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000021d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Free mockups for your next project.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000221",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Mockups",
+                    "css_classes": "dm-stack "
+                  },
+                  "elements": [
+                    {
+                      "id": "000021f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Mockups",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000220",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<ul><li><a href=\"/?pagename=studio\">Studio</a></li><li><a href=\"/?pagename=packaging\">Packaging</a></li><li><a href=\"/?pagename=urban\">Urban</a></li><li><a href=\"/?pagename=simple\">Simple</a></li><li><a href=\"/?pagename=scene-creator-kit\">Scene Creator Kit</a></li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000224",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "About",
+                    "css_classes": "dm-stack "
+                  },
+                  "elements": [
+                    {
+                      "id": "0000222",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "About",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000223",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<ul><li><a href=\"/?pagename=about\">Our story</a></li><li><a href=\"/?pagename=about#show-your-work\">How to help</a></li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000227",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Help",
+                    "css_classes": "dm-stack "
+                  },
+                  "elements": [
+                    {
+                      "id": "0000225",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Help",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000226",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<ul><li><a href=\"/?pagename=help#smart-object\">Photoshop guide</a></li><li><a href=\"/?pagename=help#troubleshooting\">Download troubleshooting</a></li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "000022a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "_title": "Information",
+                    "css_classes": "dm-stack "
+                  },
+                  "elements": [
+                    {
+                      "id": "0000228",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Information",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000229",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<ul><li><a href=\"/?pagename=faq\">FAQ</a></li><li><a href=\"/?pagename=license\">License</a></li><li><a href=\"/?pagename=contact\">Contact</a></li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

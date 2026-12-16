@@ -1,0 +1,38 @@
+name: din-mockup
+
+services:
+  wordpress:
+    image: wordpress:7.2.0-php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8084:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: din_mockup
+      WORDPRESS_DB_USER: din_mockup
+      WORDPRESS_DB_PASSWORD: ${DIN_MOCKUP_DB_PASSWORD:?Set DIN_MOCKUP_DB_PASSWORD in .env}
+    volumes:
+      - wordpress:/var/www/html
+      - ./docker/uploads.ini:/usr/local/etc/php/conf.d/zz-din-mockup-uploads.ini:ro
+      - ./wp-content/plugins/din-mockup-core:/var/www/html/wp-content/plugins/din-mockup-core
+
+  db:
+    image: mariadb:10.11.20
+    environment:
+      MARIADB_DATABASE: din_mockup
+      MARIADB_USER: din_mockup
+      MARIADB_PASSWORD: ${DIN_MOCKUP_DB_PASSWORD:?Set DIN_MOCKUP_DB_PASSWORD in .env}
+      MARIADB_ROOT_PASSWORD: ${DIN_MOCKUP_DB_ROOT_PASSWORD:?Set DIN_MOCKUP_DB_ROOT_PASSWORD in .env}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - database:/var/lib/mysql
+
+volumes:
+  wordpress:
+  database:

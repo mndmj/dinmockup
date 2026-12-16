@@ -1,0 +1,100 @@
+.dm-page .dm-faq summary > img:is(.plus, .minus) {
+    align-self: center;
+    width: 22px;
+    height: 22px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .dm-page :is(
+        button,
+        input[type="submit"],
+        .elementor-button,
+        .dm-link-button,
+        .dm-download,
+        .dm-pill,
+        .dm-filter > summary
+    ):hover:not(:disabled, [aria-disabled="true"], .is-disabled, .dm-disabled *, .dm-link-widget *),
+    .dm-page .dm-catalog-collection:hover .dm-link-button {
+        background-color: var(--ink, #181c23);
+        border-color: var(--ink, #181c23);
+        color: #fff;
+    }
+
+    .dm-page .dm-link-widget .elementor-button:hover {
+        color: var(--ink, #181c23);
+    }
+}
+
+/* Active filter chips: the label is inert; only the × removes the filter. */
+.dm-page .dm-chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-size: 13px;
+}
+
+/* Breathing room between the filter toolbar/chips and the results grid. */
+.dm-page .dm-controls ~ .dm-dynamic-grid {
+    margin-top: 28px;
+}
+
+/* Empty-results notice: clear separation from chips/toolbar and its link. */
+.dm-page .dm-status {
+    margin-top: 28px;
+    padding: 28px 24px;
+    line-height: 1.5;
+}
+
+.dm-page .dm-status a {
+    margin-left: 12px;
+    font-weight: 700;
+}
+
+.dm-page .dm-chips .dm-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px 5px 3px 12px;
+    border-radius: 999px;
+    background: var(--tint, #eff6ff);
+    color: var(--link, #1d4ed8);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.dm-page .dm-chips .dm-chip-remove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dm-page .dm-chips .dm-chip-remove:hover {
+    background: #fff;
+    color: #dc2626;
+}
+
+.dm-page .dm-chips .dm-chip-remove:focus-visible {
+    outline: 2px solid var(--blue, #2563eb);
+    outline-offset: 1px;
+}
+
+.dm-page .dm-chips .dm-clear {
+    padding: 4px 6px;
+    color: var(--link, #1d4ed8);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+    .dm-page :is(button, input[type="submit"], .elementor-button, .dm-link-button, .dm-download, .dm-pill, .dm-filter > summary) {
+        transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+    }
+}
