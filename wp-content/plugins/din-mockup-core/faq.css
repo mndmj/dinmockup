@@ -1,0 +1,166 @@
+/* FAQ page styled to the Figma frame "07 / FAQ" (node 177:1925). */
+
+/* Intro band: 160px high, 42px one-line title, 600px columns. */
+.dm-page .dm-info-hero.e-con {
+    min-height: 160px;
+    padding: 0 32px;
+    gap: 48px;
+    margin-bottom: 48px;
+    box-sizing: border-box;
+}
+
+.dm-page .dm-info-hero .elementor-heading-title {
+    font-size: 42px !important;
+    line-height: 1.25;
+}
+
+@media (min-width: 1024px) {
+    .dm-page .dm-info-hero.e-con {
+        grid-template-columns: 600px 600px;
+        align-items: center;
+    }
+
+    .dm-page .dm-info-hero .elementor-heading-title {
+        white-space: nowrap;
+    }
+
+    /* Left column (304px) + accordion (976px), 32px gap. */
+    .dm-page .dm-faq-grid.e-con {
+        grid-template-columns: minmax(0, 304fr) minmax(0, 976fr) !important;
+        gap: 32px !important;
+    }
+}
+
+.dm-page .dm-faq-grid .elementor-heading-title {
+    font-size: 28px;
+    line-height: 35px;
+}
+
+.dm-page .dm-faq-grid .dm-stack {
+    gap: 12px;
+}
+
+.dm-page .dm-faq-grid .dm-stack .elementor-widget-text-editor {
+    max-width: 270px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #545d6c;
+}
+
+/* Accordion items: 12px radius, 12px gap, open item on the light-blue surface. */
+.dm-page .dm-faq details {
+    margin-bottom: 12px;
+    background: #fff;
+    border: 1px solid #d9dee6;
+    border-radius: 12px;
+}
+
+.dm-page .dm-faq details[open] {
+    background: #eff6ff;
+}
+
+.dm-page .dm-faq summary {
+    padding: 17px 31px 16px 19px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 25px;
+    color: #181c23;
+}
+
+.dm-page .dm-faq details[open] summary {
+    padding-bottom: 12px;
+}
+
+.dm-page .dm-faq details p {
+    padding: 0 19px 24px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #545d6c;
+}
+
+/* Support callout: text left, "Contact support →" pill right. */
+.dm-page .dm-flow > .dm-box.dm-tint {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 24px;
+    row-gap: 12px;
+    align-items: center;
+    padding: 21px 24px !important;
+    min-height: 104px;
+    box-sizing: border-box;
+    background: #eff6ff;
+    border: 0;
+    border-radius: 20px;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-heading-title {
+    margin: 0;
+    font-size: 20px;
+    line-height: 25px;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-widget-heading {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-widget-text-editor {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 16px;
+    line-height: 20px;
+    color: #545d6c;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-widget-text-editor p {
+    margin: 0;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-widget-button {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.dm-page .dm-flow > .dm-box.dm-tint .elementor-button::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    background: currentColor;
+    -webkit-mask: url("icons/lucide-arrow-right.svg") center / 16px 16px no-repeat;
+    mask: url("icons/lucide-arrow-right.svg") center / 16px 16px no-repeat;
+}
+
+@media (max-width: 760px) {
+    .dm-page .dm-info-hero.e-con {
+        padding: 24px 20px;
+        gap: 16px;
+    }
+
+    .dm-page .dm-info-hero .elementor-heading-title {
+        font-size: 32px !important;
+    }
+
+    .dm-page .dm-flow > .dm-box.dm-tint {
+        grid-template-columns: 1fr;
+    }
+
+    .dm-page .dm-flow > .dm-box.dm-tint .elementor-widget-button {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: start;
+    }
+}
