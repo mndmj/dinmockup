@@ -1,0 +1,79 @@
+/* Help: "How to edit a Smart Object" and "Still need help?" cards (Figma 177:1920, 177:1923). */
+.dm-page #smart-object.e-con,
+.dm-page .dm-flow > .dm-tint.e-con {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 24px;
+    row-gap: 14px;
+    align-items: center;
+    padding: 20px 23px;
+    min-height: 104px;
+}
+
+.dm-page #smart-object.e-con { padding-inline: 23px; }
+.dm-page .dm-flow > .dm-tint.e-con { border: 0; padding-inline: 24px; }
+
+.dm-page #smart-object > .elementor-widget-heading,
+.dm-page .dm-flow > .dm-tint > .elementor-widget-heading { grid-column: 1; grid-row: 1; align-self: end; }
+.dm-page #smart-object > .elementor-element-00006cf,
+.dm-page .dm-flow > .dm-tint > .elementor-widget-text-editor { grid-column: 1; grid-row: 2; align-self: start; }
+.dm-page #smart-object > .elementor-widget-button,
+.dm-page .dm-flow > .dm-tint > .elementor-widget-button { grid-column: 2; grid-row: 1 / span 2; align-self: center; width: auto; }
+
+.dm-page #smart-object .elementor-heading-title,
+.dm-page .dm-flow > .dm-tint .elementor-heading-title { margin: 0; font-size: 20px; line-height: 1.3; }
+.dm-page #smart-object p,
+.dm-page .dm-flow > .dm-tint p { margin: 0; font-size: 16px; }
+
+/* Pill buttons with a 16px trailing icon. */
+.dm-page #smart-object .elementor-button,
+.dm-page .dm-flow > .dm-tint .elementor-button { gap: 8px; min-height: 40px; padding: 0 16px; font-size: 14px; white-space: nowrap; }
+.dm-page #smart-object .elementor-button::after,
+.dm-page .dm-flow > .dm-tint .elementor-button::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background: currentColor;
+    -webkit-mask: var(--dm-icon) center / 16px no-repeat;
+    mask: var(--dm-icon) center / 16px no-repeat;
+}
+.dm-page #smart-object .elementor-button { --dm-icon: url("icons/lucide-download.svg"); }
+.dm-page .dm-flow > .dm-tint .elementor-button { --dm-icon: url("icons/lucide-arrow-right.svg"); }
+
+@media (max-width: 767px) {
+    .dm-page #smart-object.e-con,
+    .dm-page .dm-flow > .dm-tint.e-con { grid-template-columns: 1fr; }
+    .dm-page #smart-object > .elementor-widget-button,
+    .dm-page .dm-flow > .dm-tint > .elementor-widget-button { grid-column: 1; grid-row: 3; justify-self: start; }
+}
+
+/* Disabled Download PDF: no hover change, dimmer text, not-allowed cursor. */
+.dm-page #smart-object .dm-disabled .elementor-button,
+.dm-page #smart-object .dm-disabled .elementor-button:is(:hover, :focus, :active) {
+    background: #e9edf3;
+    border-color: transparent;
+    color: #8a93a1;
+    cursor: not-allowed;
+}
+
+.dm-page #smart-object .dm-disabled { position: relative; }
+.dm-page #smart-object .dm-disabled::after {
+    content: "PDF guide is not available yet.";
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 8px);
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--ink, #181c23);
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.3;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(4px);
+    transition: opacity .15s, transform .15s, visibility .15s;
+    pointer-events: none;
+    z-index: 5;
+}
+.dm-page #smart-object .dm-disabled:is(:hover, :focus-within)::after { opacity: 1; visibility: visible; transform: none; }

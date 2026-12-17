@@ -20,6 +20,26 @@ function din_mockup_max_package_bytes(): int {
 add_action('wp_enqueue_scripts', static function (): void {
     wp_enqueue_style('din-mockup-buttons', plugins_url('buttons.css', __FILE__), [], filemtime(__DIR__ . '/buttons.css'));
 
+    if (is_page('about')) {
+        wp_enqueue_style('din-mockup-about', plugins_url('about.css', __FILE__), ['din-mockup-buttons'], filemtime(__DIR__ . '/about.css'));
+    }
+
+    if (is_page('help')) {
+        wp_enqueue_style('din-mockup-help', plugins_url('help.css', __FILE__), ['din-mockup-buttons'], filemtime(__DIR__ . '/help.css'));
+    }
+
+    if (is_page('faq')) {
+        wp_enqueue_style('din-mockup-faq', plugins_url('faq.css', __FILE__), ['din-mockup-buttons'], filemtime(__DIR__ . '/faq.css'));
+    }
+
+    if (is_page('license')) {
+        wp_enqueue_style('din-mockup-license', plugins_url('license.css', __FILE__), ['din-mockup-buttons'], filemtime(__DIR__ . '/license.css'));
+    }
+
+    if (is_page('contact')) {
+        wp_enqueue_style('din-mockup-contact', plugins_url('contact.css', __FILE__), ['din-mockup-buttons'], filemtime(__DIR__ . '/contact.css'));
+    }
+
     if (!function_exists('hfe_header_enabled') || !hfe_header_enabled()) {
         return;
     }

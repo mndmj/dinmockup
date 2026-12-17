@@ -1,0 +1,39 @@
+/* License page (Figma 177:1941): 816px guide card + 464px support card. */
+@media (min-width: 901px) {
+    .dm-page .dm-split.e-con.e-con { grid-template-columns: minmax(0, 816fr) minmax(0, 464fr); gap: 32px; align-items: start; }
+}
+
+.dm-page .dm-split > .dm-box.e-con { padding: 27px; gap: 0; border-color: var(--line, #d9dee6); }
+.dm-page .dm-split > .dm-box .elementor-heading-title { margin: 0; line-height: 1.3; }
+.dm-page .dm-split > .dm-box p { margin: 0; font-size: 16px; line-height: 1.5; }
+
+/* Main card: 32px title, then 20px sections separated by hairlines. */
+.dm-page .elementor-element-0000720 .elementor-heading-title { font-size: 32px; }
+.dm-page .elementor-element-0000721 { margin-top: 0; padding-bottom: 20px; }
+.dm-page .elementor-element-0000722,
+.dm-page .elementor-element-0000743 { margin-top: 0; padding-top: 19px; border-top: 1px solid var(--line, #d9dee6); }
+.dm-page .elementor-element-0000722 .elementor-heading-title,
+.dm-page .elementor-element-0000743 .elementor-heading-title { font-size: 20px; }
+.dm-page .elementor-element-0000723 { margin-top: 0; padding-bottom: 20px; }
+.dm-page .elementor-element-0000744 { margin-top: 0; }
+.dm-page .elementor-element-0000744 p { padding-bottom: 0; }
+
+/* Support card. */
+.dm-page .dm-split > .dm-tint.e-con { padding: 23px; gap: 14px; border: 1px solid var(--line, #d9dee6); align-items: flex-start; }
+.dm-page .dm-tint .elementor-heading-title { font-size: 20px; }
+.dm-page .dm-tint .elementor-element-0000726 { margin-bottom: 6px; }
+.dm-page .dm-tint .elementor-button { gap: 8px; min-height: 40px; padding: 0 16px; font-size: 14px; white-space: nowrap; }
+.dm-page .dm-tint .elementor-button::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background: currentColor;
+    -webkit-mask: url("icons/lucide-arrow-right.svg") center / 16px no-repeat;
+    mask: url("icons/lucide-arrow-right.svg") center / 16px no-repeat;
+}
+
+/* Title-to-body spacing (padding survives Elementor's widget margin resets). */
+.dm-page .elementor-element-0000720 { padding-bottom: 8px; }
+.dm-page .elementor-element-0000722,
+.dm-page .elementor-element-0000743 { padding-bottom: 6px; }
+.dm-page .elementor-element-0000720 .elementor-heading-title { font-size: clamp(26px, 6.5vw, 32px); }
