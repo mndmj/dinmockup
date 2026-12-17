@@ -28,6 +28,13 @@ add_action('wp_enqueue_scripts', static function (): void {
     wp_enqueue_script('din-mockup-header-menu', plugins_url('header-menu.js', __FILE__), [], filemtime(__DIR__ . '/header-menu.js'), true);
 });
 
+add_action('wp_enqueue_scripts', static function (): void {
+    if (!is_singular('dm_mockup')) {
+        return;
+    }
+    wp_enqueue_script('din-mockup-gallery-viewer', plugins_url('gallery-viewer.js', __FILE__), [], filemtime(__DIR__ . '/gallery-viewer.js'), true);
+});
+
 add_filter('walker_nav_menu_start_el', static function (string $output, WP_Post $item, int $depth, stdClass $args): string {
     if (empty($item->current) || ($args->menu ?? '') !== 'din-mockup-main-navigation'
         || !($args->walker instanceof \HFE\WidgetsManager\Widgets\NavigationMenu\Menu_Walker)) {
@@ -381,7 +388,8 @@ function din_mockup_collection_results(?WP_Term $term = null, string $view = 'mo
 }
 
 function din_mockup_collection_sidebar(?WP_Term $current, string $view = ''): string {
-    $html = '<nav aria-label="Collections"><a class="dm-sidebar-close" href="#results">Close collections</a><div><p>Browse</p>';
+    $close = '<a class="dm-sidebar-close" href="#results" aria-label="Close collections"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></a>';
+    $html = '<nav aria-label="Collections">' . $close . '<div><p>Browse</p>';
     foreach (['featured' => 'Featured', 'mockups' => 'Latest uploads'] as $slug => $label) {
         $html .= '<a href="' . esc_url(din_mockup_page_url($slug)) . '"' . ($view === $slug ? ' aria-current="page"' : '') . '>' . esc_html($label) . '</a>';
     }
@@ -616,7 +624,7 @@ add_shortcode('dm_detail', static function ($attributes): string {
                 }
             }
         }
-        $html = '<div class="dm-detail-gallery-main"' . $ratio . '><img src="' . esc_url($images[0]) . '" alt="' . esc_attr($alt_of(0)) . '"></div>';
+        $html = '<div class="dm-detail-gallery-main"' . $ratio . '><img src="' . esc_url($images[0]) . '" alt="' . esc_attr($alt_of(0)) . '"><button type="button" class="dm-view-full" aria-label="View full image" title="View full image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button></div>';
         if (count($images) > 1) {
             $html .= '<div class="dm-detail-thumbs-wrap"><button type="button" class="dm-thumbs-prev" aria-label="Scroll thumbnails back" hidden>‹</button><div class="dm-detail-thumbs">';
             foreach ($images as $index => $image) {

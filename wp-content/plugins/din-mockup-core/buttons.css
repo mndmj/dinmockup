@@ -98,3 +98,12 @@
         transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
     }
 }
+
+/* Collections drawer (tablet/mobile): round icon close button at top-right.
+   Display/visibility stay with the page template's .dm-sidebar-close rules. */
+/* Anchored to the drawer (position:fixed when open), not the nav, so it sits in the top-right corner above the list. */
+.dm-sidebar .dm-sidebar-close{position:absolute;top:0;right:0;box-sizing:border-box;width:36px;height:36px;padding:9px;border-radius:50%;background:#fee2e2;color:#dc2626;line-height:0;text-decoration:none}
+.dm-sidebar .dm-sidebar-close svg{display:block;width:18px;height:18px}
+.dm-sidebar .dm-sidebar-close:hover,.dm-sidebar .dm-sidebar-close:focus-visible{background:#fecaca}
+/* Open collections drawer covers the site header so its close button stays reachable. */
+.dm-sidebar:target{z-index:120 !important}
