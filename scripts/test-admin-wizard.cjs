@@ -78,12 +78,12 @@ const check = (label, cond, extra = '') => {
     check('starts on step 1', await ev(`document.querySelector('[data-pane="1"]').hidden===false && document.querySelector('[data-pane="2"]').hidden===true`));
     await shot('wizard-1-upload.png');
 
-    // Step 1: ZIP (rights are confirmed automatically) -> auto-save lands on step 3.
+    // Step 1: ZIP (rights are confirmed automatically) -> auto-save lands on step 2 (Details).
     const { result } = await send('Runtime.evaluate', { expression: `document.getElementById('dm-package-file')` });
     await send('DOM.setFileInputFiles', { objectId: result.objectId, files: [path.resolve(__dirname, '..', 'artifacts', process.env.DM_ZIP || 'wizard-sample.zip')] });
     await ev(`document.getElementById('dm-package-file').dispatchEvent(new Event('change'))`);
     await sleep(7000);
-    check('after upload on step 3', await ev(`location.search.includes('dm_step=3') && document.querySelector('[data-pane="3"]').hidden===false`), await ev('location.search'));
+    check('after upload on step 2', await ev(`location.search.includes('dm_step=2') && document.querySelector('[data-pane="2"]').hidden===false && document.querySelector('[data-pane="3"]').hidden===true`), await ev('location.search'));
     check('3 preview candidates', (await ev(`document.querySelectorAll('.dm-wiz-pic').length`)) === 3);
     const postId = await ev(`document.getElementById('post_ID').value`);
     console.log('post id', postId);

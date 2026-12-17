@@ -129,6 +129,29 @@ add_action('save_post_dm_mockup', static function (int $post_id): void {
     }
 }, 5);
 
+/* PHP drops $_POST and $_FILES when a request exceeds post_max_size, and WordPress then bounces to
+   the Add New screen. Send the editor back to the wizard with a notice instead. */
+add_action('admin_init', static function (): void {
+    global $pagenow;
+    if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST' || !empty($_POST) || !empty($_FILES)
+        || (int) ($_SERVER['CONTENT_LENGTH'] ?? 0) <= 0 || !in_array($pagenow, ['post.php', 'post-new.php'], true)) {
+        return;
+    }
+    $referer = wp_validate_redirect((string) wp_get_raw_referer(), '');
+    $query = [];
+    parse_str((string) wp_parse_url($referer, PHP_URL_QUERY), $query);
+    $post_id = (int) ($query['post'] ?? 0);
+    if ($post_id > 0 && get_post_type($post_id) === 'dm_mockup' && current_user_can('edit_post', $post_id)) {
+        $target = add_query_arg(['post' => $post_id, 'action' => 'edit', 'dm_step' => 1, 'dm_toolarge' => 1], admin_url('post.php'));
+    } elseif (($query['post_type'] ?? '') === 'dm_mockup' && current_user_can('edit_posts')) {
+        $target = add_query_arg(['post_type' => 'dm_mockup', 'dm_toolarge' => 1], admin_url('post-new.php'));
+    } else {
+        return;
+    }
+    wp_safe_redirect($target);
+    exit;
+}, 1);
+
 add_action('edit_form_top', static function (WP_Post $post): void {
     if ($post->post_type !== 'dm_mockup') {
         return;
@@ -146,6 +169,9 @@ add_action('edit_form_top', static function (WP_Post $post): void {
     $ok = get_transient('dm_pkg_ok_' . $id . '_' . $user);
     delete_transient('dm_pkg_err_' . $id . '_' . $user);
     delete_transient('dm_pkg_ok_' . $id . '_' . $user);
+    if (!empty($_GET['dm_toolarge'])) {
+        $errors = ['The ZIP is larger than the maximum package size of ' . size_format(din_mockup_max_package_bytes(), 0) . ', so it was not uploaded. Choose a smaller ZIP.'];
+    }
     $step = isset($_GET['dm_step']) ? max(1, min(4, (int) $_GET['dm_step'])) : ($path === '' ? 1 : 2);
     if (is_array($errors) && $errors) {
         $text = implode(' ', $errors);
@@ -164,7 +190,7 @@ add_action('edit_form_top', static function (WP_Post $post): void {
     <input type="hidden" name="dm_wizard_step" id="dm-wizard-step" value="<?php echo (int) $step; ?>">
     <input type="hidden" name="post_status" value="<?php echo esc_attr(in_array($status, ['auto-draft', 'draft', 'pending'], true) ? 'draft' : $status); ?>">
     <input type="hidden" name="dm_orientation_orig" value="<?php echo esc_attr(implode(',', $orientation)); ?>">
-    <div class="dm-wiz" data-step="<?php echo (int) $step; ?>">
+    <div class="dm-wiz" data-step="<?php echo (int) $step; ?>" data-max-bytes="<?php echo (int) din_mockup_max_package_bytes(); ?>" data-max-label="<?php echo esc_attr(size_format(din_mockup_max_package_bytes(), 0)); ?>">
         <?php if (is_array($errors) && $errors) : ?>
             <div class="notice notice-error dm-wiz-notice"><p><?php echo esc_html(implode(' ', $errors)); ?></p></div>
         <?php elseif (is_string($ok) && $ok !== '') : ?>
@@ -185,6 +211,7 @@ add_action('edit_form_top', static function (WP_Post $post): void {
                 <small>Must contain at least 1 PSD + 1 JPG/PNG/WebP image · max <?php echo esc_html(size_format(din_mockup_max_package_bytes(), 0)); ?></small>
                 <input type="file" id="dm-package-file" name="dm_package_file" accept=".zip">
             </label>
+            <div class="notice inline dm-wiz-filerror" role="alert" hidden><p></p></div>
             <p class="dm-wiz-uploading" hidden>Uploading and checking the ZIP… this can take a moment for large packages.</p>
             <?php if ($path !== '') : ?>
                 <p><strong><?php echo esc_html((string) get_post_meta($id, '_dm_package_file', true)); ?></strong> — checked ✓</p>

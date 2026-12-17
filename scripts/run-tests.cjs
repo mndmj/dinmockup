@@ -35,7 +35,9 @@ function prepare() {
 function cleanup() {
   wpPhp(`foreach (get_posts(['post_type'=>'dm_mockup','post_status'=>'any','numberposts'=>-1,'s'=>'Wizard test']) as $p) wp_delete_post($p->ID, true);
     foreach (get_posts(['post_type'=>'dm_mockup','post_status'=>'any','numberposts'=>-1,'s'=>'Responsive wizard']) as $p) wp_delete_post($p->ID, true);
-    require_once ABSPATH.'wp-admin/includes/user.php'; $u=get_user_by('login','${TEST_USER}'); if($u) wp_delete_user($u->ID);`);
+    $u=get_user_by('login','${TEST_USER}');
+    if($u) foreach (get_posts(['post_type'=>'dm_mockup','post_status'=>['auto-draft','draft'],'author'=>$u->ID,'numberposts'=>-1]) as $p) { if (in_array($p->post_title, ['', 'Auto Draft'], true)) wp_delete_post($p->ID, true); }
+    require_once ABSPATH.'wp-admin/includes/user.php'; if($u) wp_delete_user($u->ID);`);
   docker('chown', '-R', 'www-data:www-data', '/var/www/html/wp-content/uploads/dm-packages');
 }
 
@@ -47,6 +49,7 @@ const suites = [
   { name: 'filter responsive (browser)', cmd: ['node', [path.join(scripts, 'check-filter-responsive.cjs')]] },
   { name: 'admin wizard (browser)', cmd: ['node', [path.join(scripts, 'test-admin-wizard.cjs')], { DM_ZIP: SAMPLE_ZIP }] },
   { name: 'admin wizard responsive (browser)', cmd: ['node', [path.join(scripts, 'check-wizard-responsive.cjs')]] },
+  { name: 'oversized upload notice (browser)', cmd: ['node', [path.join(scripts, 'test-upload-limit.cjs')]] },
 ];
 
 let results = [];

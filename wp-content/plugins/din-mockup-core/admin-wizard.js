@@ -30,9 +30,25 @@
 
     // Step 1: uploading a ZIP saves immediately so its images can be picked.
     var file = document.getElementById('dm-package-file');
+    var maxLabel = wiz.dataset.maxLabel || '';
+    var fileError = wiz.querySelector('.dm-wiz-filerror');
+    function formatSize(bytes) { return (bytes / 1048576).toFixed(1) + ' MB'; }
+    function showFileError(message) {
+        fileError.querySelector('p').textContent = message;
+        fileError.hidden = false;
+        wiz.querySelector('.dm-wiz-uploading').hidden = true;
+        if (typeof fileError.scrollIntoView === 'function') fileError.scrollIntoView({ block: 'nearest' });
+    }
     file.addEventListener('change', function () {
         if (!file.files.length) return;
-        stepInput.value = 3;
+        fileError.hidden = true;
+        var maxBytes = +wiz.dataset.maxBytes || 0;
+        if (maxBytes && file.files[0].size > maxBytes) {
+            showFileError('“' + file.files[0].name + '” is ' + formatSize(file.files[0].size) + '. The maximum package size is ' + maxLabel + '. Choose a smaller ZIP.');
+            file.value = '';
+            return;
+        }
+        stepInput.value = step + 1; // after the upload, the reloaded wizard opens the next step (Details)
         wiz.querySelector('.dm-wiz-uploading').hidden = false;
         var save = wiz.querySelector('.dm-wiz-quicksave');
         save.disabled = false;
