@@ -39,7 +39,11 @@ $form_elements = [[
     'id' => 'mfctr01', 'elType' => 'container', 'isInner' => false,
     'settings' => ['flex_direction' => 'column', 'boxed_width' => ['unit' => 'px', 'size' => 720, 'isLinked' => true], 'css_classes' => 'dm-metform-contact-fields'],
     'elements' => [
-        $field('mf00001', 'mf-email', $base('Email', 'email', 'Your email address', true)),
+        $field('mf00005', 'mf-text', $base('Name', 'name', 'Your name', false)),
+        $field('mf00001', 'mf-email', $base('Email', 'email', 'you@example.com', true)),
+        $field('mf00006', 'mf-text', $base('Topic', 'topic', 'e.g. Download issue', false)),
+        // Hidden in the UI by contact.css; filled from ?mockup= by the page script so the
+        // Detail → Contact flow still reports which mockup the visitor was looking at.
         $field('mf00002', 'mf-text', $base('Mockup link', 'mockup_link', 'Link to the mockup (optional)', false)),
         $field('mf00003', 'mf-textarea', $base('Message', 'message', 'How can we help?', true)),
         $field('mf00004', 'mf-button', [

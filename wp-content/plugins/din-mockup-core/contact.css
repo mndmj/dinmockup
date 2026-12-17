@@ -1,0 +1,163 @@
+/* Contact page form (MetForm) styled to the Figma "Formulir kontak" frame (node 144:1980).
+   MetForm ships its own per-widget rules (.elementor-XXX .elementor-element… .mf-input) with
+   higher specificity, so the key properties below use !important. */
+
+.dm-page .dm-box .mf-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+}
+
+.dm-page .dm-box .mf-input-label {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    line-height: 18px !important;
+    color: #181c23 !important;
+    margin: 0;
+}
+
+.dm-page .dm-box .mf-input-required-indicator {
+    color: #dc2626 !important;
+}
+
+.dm-page .dm-box .mf-input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 40px !important;
+    padding: 0 12px !important;
+    background: #fff !important;
+    border: 1px solid #8994a4 !important;
+    border-radius: 12px !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 16px !important;
+    color: #181c23 !important;
+    box-shadow: none !important;
+}
+
+.dm-page .dm-box .mf-input::placeholder {
+    color: #545d6c !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 16px !important;
+    opacity: 1;
+}
+
+.dm-page .dm-box .mf-input:focus {
+    outline: 2px solid #bfdbfe;
+    outline-offset: 0;
+    border-color: #2563eb !important;
+}
+
+.dm-page .dm-box textarea.mf-input {
+    height: 80px !important;
+    padding: 10px 12px !important;
+    resize: vertical;
+}
+
+.dm-page .dm-box .mf-invalid {
+    border-color: #dc2626 !important;
+}
+
+.dm-page .dm-box .mf-button,
+.dm-page .dm-box .dm-contact-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px !important;
+    min-width: 0;
+    padding: 0 16px !important;
+    margin-top: 4px;
+    background: #2563eb !important;
+    color: #fff !important;
+    border: 0 !important;
+    border-radius: 999px !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    box-shadow: none !important;
+    cursor: pointer;
+}
+
+.dm-page .dm-box .mf-button:hover,
+.dm-page .dm-box .dm-contact-submit:hover {
+    background: #1d4ed8 !important;
+}
+
+/* Layout: Figma frame 800px form card + 480px aside, 32px gap (desktop). */
+@media (min-width: 1024px) {
+    .dm-page .dm-split:has(.dm-metform-contact-fields) {
+        grid-template-columns: 800px 480px;
+        justify-content: start;
+    }
+}
+
+/* Form card: 31px inner padding, 32px heading (Figma "Send a message"). */
+.dm-page .dm-box:has(.dm-metform-contact-fields) {
+    padding: 27px 31px 31px !important;
+    gap: 0 !important;
+}
+
+.dm-page .dm-box:has(.dm-metform-contact-fields) .elementor-heading-title {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0 0 18px;
+}
+
+.dm-page .dm-metform-contact-fields {
+    gap: 16px !important;
+}
+
+/* Mockup link is filled by ?mockup= from the Detail page, not typed by visitors. */
+.dm-page .dm-metform-contact-fields .elementor-widget:has(input[name="mockup_link"]) {
+    display: none !important;
+}
+
+/* Aside card (Figma "Informasi untuk bantuan", 480px): two sections split by a 1px rule. */
+@media (min-width: 1024px) {
+    .dm-page .dm-split:has(.dm-metform-contact-fields) {
+        grid-template-columns: minmax(0, 800fr) minmax(0, 480fr) !important;
+        gap: 32px !important;
+    }
+}
+
+.dm-page .dm-box.dm-tint {
+    padding: 22px !important;
+    gap: 0 !important;
+    background: #eff6ff;
+    border: 1px solid #d9dee6;
+    border-radius: 20px;
+    min-height: 0 !important;
+    align-self: start;
+}
+
+.dm-page .dm-box.dm-tint .elementor-heading-title {
+    margin: 0;
+    font-size: 20px;
+    line-height: 25px;
+    font-weight: 700;
+    color: #181c23;
+}
+
+.dm-page .dm-box.dm-tint .elementor-widget-text-editor {
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #545d6c;
+}
+
+.dm-page .dm-box.dm-tint .elementor-widget-text-editor p {
+    margin: 0;
+}
+
+.dm-page .dm-box.dm-tint .elementor-widget-text-editor a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.dm-page .dm-box.dm-tint .elementor-widget-heading ~ .elementor-widget-heading {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #d9dee6;
+}
